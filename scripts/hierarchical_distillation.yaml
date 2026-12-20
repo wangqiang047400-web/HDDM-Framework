@@ -1,0 +1,21 @@
+seed: 42
+rank: 8
+lora_alpha: 16
+dropout: 0.05
+targets: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+lr: 0.0001
+projection_lr: 0.0002
+betas: [0.9, 0.95]
+weight_decay: 0.01
+epochs: 10
+batch: 8
+effective_batch: 32
+max_length: 2048
+temperature: 2.0
+alpha: 0.5
+beta: 0.5
+levels: [0.3, 0.4, 0.3]
+objectives: [0.3, 0.2, 0.4, 0.1]
+quality_weights: [0.4, 0.4, 0.2]
+threshold: 0.8
+key_weight: 2.0

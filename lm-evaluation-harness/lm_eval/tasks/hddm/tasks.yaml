@@ -1,0 +1,8 @@
+logiqa: choice
+anli_r1: choice
+gsm8k: number
+mathqa: choice
+commonsenseqa: choice
+openbookqa: choice
+boolq: binary
+race: choice

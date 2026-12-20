@@ -1,0 +1,12 @@
+merge_method: task_adaptive_dynamic_merge
+models: [logic, math, commonsense, semantics]
+calibration:
+  per_task: 128
+  max_length: 2048
+merge_params:
+  subspace_rank: 64
+  energy_threshold: 0.95
+  reg_lambda: 0.001
+  eta: 0.1
+  rho: 0.1
+  kappa: 0.2
