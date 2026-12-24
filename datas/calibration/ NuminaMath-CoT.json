@@ -1,0 +1,642 @@
+[
+    {
+    "problem": "Determine how many subsets of $\\{1, 2, 3, \\dots, 15\\}$, including the empty set, are \"spacy\", where a spacy set contains no more than one out of any three consecutive integers.\n\nA. 406\nB. 408\nC. 407\nD. 403",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The values of \\( x \\) that satisfy the equation \\( 2^{2x} - 8 \\cdot 2^x + 12 = 0 \\) are:\n\nA. \\(\\lg 3\\).\nB. \\(\\frac{1}{2} \\lg 6\\).\nC. \\(1 + \\lg \\frac{3}{2}\\).\nD. \\(1 + \\frac{\\lg 3}{\\lg 2}\\).\nE. None of the above.\n(20th Annual American High School Mathematics Examination, 1969)",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Given positive numbers $x$ and $y$ satisfying $x + 2y - 9 = 0$, the minimum value of $\\frac {2}{y}+ \\frac {1}{x}$ is _______.\n\nA. 5\nB. 6\nC. 4\nD. 1",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "For every certain number of years a human ages, a dog ages 7 years. When Max is 3, his 3-year-old dog will be 18 years older in dog years. How many years does a human age when a dog ages 7 years?\n\nA. 1.1672\nB. 1.1663\nC. 1.1667\nD. 1.1669",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "The quadratic \\( px^2 + qx + r \\) is expressed in the form \\( 7(x-5)^2 + 14 \\). When the quadratic \\( 5px^2 + 5qx + 5r \\) is expressed in the form \\( m(x-h)^2 + k \\), what is the value of \\( h \\)?\n\nA. 9\nB. 1\nC. 6\nD. 5",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "There are 14 teams in a certain league and each team plays each of the other teams exactly once. What is the total number of games played?\n\nA. 91\nB. 95\nC. 86\nD. 90",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "If $f(\\cos x) = \\cos(3x)$, then the value of $f(\\sin 30°)$ is _________.\n\nA. -5\nB. -3\nC. -1\nD. 1",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Jolene and Phil have four children, each with the same birthday. They gave birth to their first child exactly 15 years ago. They gave birth to their second child exactly one year after the birth of their first child. They gave birth to their third child on the fourth birthday of their second child. After some years of the birth of their third child, they gave birth to their fourth child. Their fourth child is 8 years old. How many years after the birth of their third child did they give birth to their fourth child?\n\nA. 2\nB. 5\nC. 7\nD. 3",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "If $m$ is a constant such that $4x^2 + 16x + m$ is the square of a binomial, what is $m$?\n\nA. 15\nB. 19\nC. 16\nD. 17",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Mike gets paid 100 dollars a week. He decides to spend half of that at an arcade. He spends 10 dollars at the arcade on food and uses the rest on arcade tokens. He can play for 1 hour for $8. How many minutes can he play?\n\nA. 296\nB. 300\nC. 297\nD. 303",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A map of a botanical garden uses a scale where one inch represents 500 feet. On this map, a path is drawn as a line segment that measures 6.5 inches. How many feet does this path actually measure in the garden?\n\nA. 3253\nB. 3250\nC. 3248\nD. 3251",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "How many paths are there from point $A$ to point $B$ in a grid of size 7x8, if movement is restricted to upward or rightward steps only?\n\nA. 6440\nB. 6436\nC. 6432\nD. 6435",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "A set of $n$ people participate in an online rugby tournament. Each person may be a member of any number of $6$-player teams, but no two teams may have exactly the same $6$ members. The site statistics show an intriguing fact: The average, over all subsets of size $10$ of the set of $n$ participants, of the number of complete teams whose members are among those $10$ people is equal to the reciprocal of the average, over all subsets of size $9$ of the set of $n$ participants, of the number of complete teams whose members are among those $9$ people. How many values of $n$, $10 \\leq n \\leq 2017$, can be the number of participants?\n\nA. 557\nB. 562\nC. 567\nD. 565",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Benjamin walks at a constant rate of 4 miles per hour. After walking for 2 hours, how many miles did he cover? Express your answer as a decimal to the nearest tenth.\n\nA. 7.8\nB. 7.5\nC. 8.3\nD. 8.0",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "13 campers went rowing and some campers went hiking in the morning. 21 campers went rowing in the afternoon. In all, 34 campers went rowing. How many campers went hiking in the morning?\n\nA. 3\nB. 2\nC. 0\nD. 1",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Find $\\frac{\\frac{1}{5} + \\frac{1}{3}}{ \\frac{3}{4} - \\frac{1}{8}}$. Express your answer as a fraction in simplest form.\n\nA. $\\frac{68}{75}$\nB. $\\frac{64}{75}$\nC. $\\frac{62}{75}$\nD. $\\frac{69}{75}$",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Tino has 24 more jellybeans than Lee. Arnold has half as many jellybeans as Lee. If Tino has 34 jellybeans, how many jellybeans does Arnold have?\n\nA. 0\nB. 1\nC. 7\nD. 5",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Diana is painting statues. She has 7/16 of a gallon of paint remaining. Each statue requires 1/16 gallon of paint. How many statues can she paint?\n\nA. 7\nB. 11\nC. 3\nD. 9",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "A parallelogram is generated by the vectors $\\begin{pmatrix} 3 \\\\ 2 \\\\ 1 \\end{pmatrix}$ and $\\begin{pmatrix} 2 \\\\ -2 \\\\ -2 \\end{pmatrix}$. Find the cosine of the angle $\\phi$ between the diagonals of this parallelogram.\n\nA. $-\\frac{6}{13}$\nB. $\\frac{3}{13}$\nC. $-\\frac{1}{13}$\nD. $-\\frac{4}{13}$",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Adjacent sides of Figure 1 are perpendicular. Four sides of Figure 1 are removed to form Figure 2. What is the total length, in units, of the segments in Figure 2?\n\n[asy]\ndraw((0,0)--(4,0)--(4,6)--(3,6)--(3,3)--(1,3)--(1,8)--(0,8)--cycle);\ndraw((7,8)--(7,0)--(11,0)--(11,6)--(10,6));\nlabel(\"Figure 1\",(2,0),S);\nlabel(\"Figure 2\",(9,0),S);\nlabel(\"8\",(0,4),W);\nlabel(\"2\",(2,3),S);\nlabel(\"6\",(4,3),E);\nlabel(\"1\",(.5,8),N);\nlabel(\"1\",(3.5,6),N);\n\n[/asy]\n\nA. 15\nB. 19\nC. 22\nD. 23",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Let $s(\\theta) = \\frac{1}{2-\\theta}$. Calculate $s(s(s(s(s(s(s(s(50))))))))$ (where $s$ is applied 8 times).\n\nA. 50\nB. 49\nC. 48\nD. 52",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Given quadrilateral \\(ABCD\\) where \\(AD \\parallel BC\\), \\(\\angle A = 90^\\circ\\), \\(CD \\perp BD\\), and \\(DE \\perp BC\\) with \\(E\\) being the midpoint of \\(BC\\), determine which of the following statements is incorrect:\n\nA. \\(CD\\) is a tangent to the circle passing through \\(A, B, D\\).\nB. \\(BD\\) is a tangent to the circle passing through \\(C, D, E\\).\nC. \\(AD\\) is a tangent to the circle passing through \\(B, D, C\\).\nD. \\(CB\\) is a tangent to the circle passing through \\(B, D, E\\).",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Alex has some cakes that are each cut into 8 slices. A fourth of the slices are given away to his friends. A third of the remaining slices are given away to his family. Alex eats 3 slices and has 5 slices left. How many cakes did Alex have initially?\n\nA. 2\nB. 0\nC. 3\nD. 4",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "A line segment $AB$ has a length of $10$ cm. A point $G$ is randomly chosen on the line segment, and a circle is drawn with $AG$ as the radius. The probability that the area of the circle is between $36π$ square centimeters and $64π$ square centimeters is $\\underline{\\text{________}}$.\nA: $\\frac{9}{25}$\nB: $\\frac{16}{25}$\nC: $\\frac{3}{10}$\nD: $\\frac{1}{5}$\n\nA. $\\frac{1}{5}$\nB. $\\frac{5}{5}$\nC. $\\frac{0}{5}$\nD. $\\frac{4}{5}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Murtha continues her pebble collection with the same strategy, collecting one pebble on the first day and increasing the count by one each day. However, on the 15th day, she decides to double the number of pebbles she would normally collect. How many pebbles will she have collected at the end of the fifteenth day?\n\nA. 135\nB. 132\nC. 136\nD. 134",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "If $a$ and $b$ are positive integers such that $\\gcd(a,b) = 9$, then what is the smallest possible value of $\\gcd(12a,18b)$?\n\nA. 54\nB. 52\nC. 57\nD. 55",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Trent caught some tadpoles then let 75% of them go. He kept 45 tadpoles. How many tadpoles did he catch initially?\n\nA. 183\nB. 185\nC. 178\nD. 180",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "The average of temperatures at noontime from Monday to Friday is 60; the lowest one is 45. What is the possible maximum range of the temperatures?\n\nA. 74\nB. 75\nC. 76\nD. 72",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A pharmacy needs a total of 100 tubs for the week. They have some tubs left in storage, and they need to buy the rest. They buy a quarter of the remaining tubs from a new vendor and the rest from their usual vendor. They buy 60 tubs from the usual vendor. How many tubs do they have left in storage?\n\nA. 18\nB. 20\nC. 23\nD. 19",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Given a geometric sequence $\\{a_n\\}$ where all terms are positive, and the sum of the first $n$ terms is $S_n$. It is also given that $4a_3$, $a_5$, and $2a_4$ form an arithmetic sequence. If $a_1 = 1$, then $S_4 =$ (　　)\n\nA: 7  \nB: 8  \nC: 15  \nD: 16\n\nA. 16\nB. 15\nC. 12\nD. 17",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A, B, and C started a partnership business by investing Rs. 8000, Rs. 4000, and Rs. 2000 respectively. At the end of the year, the profits were distributed among them. If C's share of profit is 36000, what is the total profit?\n\nA. 251995\nB. 251997\nC. 252004\nD. 252000",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Given that the probability distribution of the random variable $X$ is $P(X=k)=\\frac {1}{2^{k}}$ for $k=1,2,\\ldots$, find the value of $P(2<X\\leq 4)$.\n\nA. $\\frac{4}{16}$\nB. $\\frac{2}{16}$\nC. $\\frac{3}{16}$\nD. $\\frac{7}{16}$",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Given an arithmetic sequence $\\{a_n\\}$, where $a_2 + a_3 = 14$ and $a_4 - a_1 = 6$.\n\n(1) Find the general formula for the sequence $\\{a_n\\}$.\n(2) Let $\\{b_n\\}$ be a geometric sequence satisfying $b_2 = a_1$ and $b_3 = a_3$. If $b_6 = a_m$, find the value of the real number $m$.\n\nA. 31\nB. 30\nC. 26\nD. 29",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Laura worked $(t-4)$ hours and earned $(3t-7)$ dollars per hour on Tuesday. Her colleague Bob worked $(3t-12)$ hours but earned only $(t-3)$ dollars per hour. They earned the same amount. What is the value of $t$?\n\nA. 2\nB. 8\nC. 4\nD. 0",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "As shown in Figure 1, Angelina uses 18 toothpicks to build a three-step staircase. According to this calculation, to build a five-step staircase, she would need ( ) more toothpicks.\n\nA. 9\nB. 18\nC. 20\nD. 22\nE. 24",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "The sequence of numbers starts with 11, 23, 47, 83, and the following numbers are 131, 191, 263, 347, 443, 551, and 671. What is the fifth number in the sequence?\n\nA. 128\nB. 131\nC. 127\nD. 126",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Mario has 3 hibiscus plants, 2 rose plants, and 1 sunflower plant in his garden. The first hibiscus plant has 2 flowers and follows a growth rate of 3 new flowers each week. The second hibiscus plant has twice as many flowers as the first hibiscus plant and follows a growth rate of 4 new flowers each week. The third hibiscus plant has four times as many flowers as the second hibiscus plant and follows a growth rate of 5 new flowers each week.\n\nFor the rose plants, the first rose plant has 3 flowers and follows a growth rate of 2 new flowers each week. The second rose plant has 5 flowers and follows a growth rate of 3 new flowers each week.\n\nThe sunflower plant initially has 6 flowers and its growth rate doubles the number of flowers every week.\n\nGiven that it is the beginning of the third week since Mario last checked his garden, calculate the total number of blossoms that Mario now has in his garden.\n\nA. 91\nB. 86\nC. 92\nD. 88",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Evaluate the sum of the infinite series \\( 2 + 4\\left(\\dfrac{1}{2023}\\right)(1+\\frac{1}{1}) + 6\\left(\\dfrac{1}{2023}\\right)^2(1+\\frac{1}{2}) + 8\\left(\\dfrac{1}{2023}\\right)^3(1+\\frac{1}{3}) + \\dots \\).\n\nA. $\\frac{8193244}{2044242}$\nB. $\\frac{8193249}{2044242}$\nC. $\\frac{8193248}{2044242}$\nD. $\\frac{8193245}{2044242}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Let\n\\[x^5 - 2x^3 - x^2 - x - 2 = q_1(x) q_2(x) \\dotsm q_m(x),\\]where each non-constant polynomial $q_i(x)$ is monic with integer coefficients, and cannot be factored further over the integers. Compute $q_1(3) + q_2(3) + \\dots + q_m(3).$\n\nA. 33\nB. 30\nC. 28\nD. 26",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Let  $\\mathcal{P}$  be a parallelepiped with side lengths  $x$ ,  $y$ , and  $z$ .  Suppose that the four space diagonals of  $\\mathcal{P}$  have lengths  $15$ ,  $17$ ,  $21$ , and  $23$ .  Compute  $x^2+y^2+z^2$ .\n\nA. 374\nB. 371\nC. 375\nD. 376",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "If a is a certain number and a ^ 3 = 21 * 35 * 45 * 35, what is the value of a?\n\nA. 108\nB. 100\nC. 109\nD. 105",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Twelve families have an average of 3 children per family. If exactly three of these families are childless, what is the average number of children in the families with children? Express your answer as a decimal to the nearest tenth.\n\nA. 4.1\nB. 4.0\nC. 4.3\nD. 3.5",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Angelina is 4 years older than Justin is now. In 5 years, Angelina will be 40 years old. Larry is 50% older than Justin and has 0.75 times the age difference between Justin and Angelina. Calculate the current ages of Justin and Larry.\n\nA. 46.4\nB. 46.5\nC. 46.1\nD. 47.0",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Four mathletes and two coaches sit at a circular table. How many distinct arrangements are there of these six people if the two coaches sit opposite each other?\n\nA. 23\nB. 22\nC. 19\nD. 24",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Compute the result of $27^{- \\frac {1}{3}}$.\n\nA. $\\frac{1}{3}$\nB. $\\frac{6}{3}$\nC. $\\frac{4}{3}$\nD. $\\frac{5}{3}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The cubic polynomial\n\\[27x^3 - 6x^2 - 6x - 2 = 0\\]has a real root of the form $\\frac{\\sqrt[3]{a} + \\sqrt[3]{b} + 2}{c},$ where $a,$ $b,$ and $c$ are positive integers. Find $a + b + c.$\n\nA. 80\nB. 71\nC. 75\nD. 72",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "If $\\mathbf{a}$ and $\\mathbf{b}$ are two unit vectors, with an angle of $\\frac{\\pi}{4}$ between them, then compute the volume of the parallelepiped generated by $\\mathbf{a},$ $\\mathbf{a} + \\mathbf{a} \\times \\mathbf{b},$ and $\\mathbf{b}.$\n\nA. $\\frac{3}{2}$\nB. $\\frac{1}{2}$\nC. $\\frac{5}{2}$\nD. $\\frac{4}{2}$",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A particular library has 75 books in a special collection, all of which were in the library at the beginning of the month. These books are occasionally loaned out through an inter-library program. By the end of the month, 70 percent of books that were loaned out are returned and there are 63 books in the special collection at that time. How many books of the special collection were loaned out during that month?\n\nA. 44\nB. 43\nC. 40\nD. 45",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "When the base-10 integers 150 and 950 are expressed in base 2, how many more digits does 950 have than 150 (after being converted)?\n\nA. 7\nB. 2\nC. 6\nD. 1",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function such that $f(1) = 2$ and for all real numbers $x$ and $y,$ it satisfies:\n\\[ 2f(x^2 - y^2) = (x - y)(f(x) + f(y)) \\]\nLet $n$ be the number of possible values of $f(2),$ and let $s$ be the sum of all possible values of $f(2).$ Find $n \\times s.$\n\nA. 1\nB. 2\nC. 5\nD. 0",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Suppose that \\(a, b, c\\), and \\(d\\) are real numbers such that \\(a+b+c+d=8\\). Compute the minimum possible value of\n$$\n20\\left(a^{2}+b^{2}+c^{2}+d^{2}\\right)-\\sum_{\\text {sym }} a^{3} b,\n$$\nwhere the sum is over all 12 symmetric terms.\n\nA. 116\nB. 112\nC. 113\nD. 108",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Calculate $3 \\cdot 7^{-1} - 5 \\cdot 9^{-1} \\pmod{35}$.\n\nExpress your answer as an integer from $0$ to $34$, inclusive.\n\nA. 0\nB. 1\nC. 3\nD. 5",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Let $P$ be a point not on line $XZ$ and $Q$ a point on line $XZ$ such that $PQ \\perp XZ$. Meanwhile, $R$ is a point on line $XP$ such that $YR \\perp XP$. If $YR = 6$, $PQ = 10$, and $XZ = 7$, then what is the length of $XP$?\n\nA. $\\frac{37}{3}$\nB. $\\frac{38}{3}$\nC. $\\frac{33}{3}$\nD. $\\frac{35}{3}$",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "If $x \\heartsuit y = 4x + 6y$ for all $x$ and $y$, what is the value of $3 \\heartsuit 5$?\n\nA. 42\nB. 45\nC. 40\nD. 47",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "A \\( 5 \\mathrm{~cm} \\) by \\( 5 \\mathrm{~cm} \\) pegboard and a \\( 10 \\mathrm{~cm} \\) by \\( 10 \\mathrm{~cm} \\) pegboard each have holes at the intersection of invisible horizontal and vertical lines that occur in \\( 1 \\mathrm{~cm} \\) intervals from each edge. Pegs are placed into the holes on the two main diagonals of both pegboards. The \\( 5 \\mathrm{~cm} \\) by \\( 5 \\mathrm{~cm} \\) pegboard is shown; it has 16 holes. The 8 shaded holes have pegs, and the 8 unshaded holes do not. How many empty holes does the \\( 10 \\mathrm{~cm} \\) by \\( 10 \\mathrm{~cm} \\) pegboard have?\n\nA. 103\nB. 98\nC. 100\nD. 97",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "A 60 meter rope was cut into 3 parts in the ratio of 3:4:5. How long is the shortest part?\n\nA. 15\nB. 12\nC. 11\nD. 16",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The eccentricity of the ellipse $\\frac{x^{2}}{6}$$+ \\frac{y^{2}}{8}$$=1 is (　　).\nA: $\\frac{1}{2}$\nB: $\\frac{1}{4}$\nC: $\\frac{1}{3}$\nD: $\\frac{\\sqrt{3}}{3}$\n\nA. $\\frac{0}{2}$\nB. $\\frac{2}{2}$\nC. $\\frac{1}{2}$\nD. $\\frac{5}{2}$",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Consider a triangle $ABC$ where $M$ is the midpoint of $\\overline{BC}$. If $P$ is a point such that $\\overline{AP}$ is perpendicular to $\\overline{BC}$ and intersects it at $M$, determine $\\cos \\angle PMC$.\n\nA. 0\nB. 2\nC. 4\nD. 5",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The operation \\( \\# \\) is defined as \\( a \\# b = (a+2b)(a-2b) \\). What is the value of \\( 5 \\# 2 \\)?\n\nA. 9\nB. 12\nC. 14\nD. 8",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Jana is 5 inches taller than Kelly, and Kelly is 3 inches shorter than Jess. If Jess is 72 inches tall, how tall is Jana?\n\nA. 74\nB. 70\nC. 78\nD. 76",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Solve the problem where the equation $\\sin^2 x + \\sin^2 3x + \\sin^2 5x + \\sin^2 7x = 2$ must be reduced to the equivalent equation $\\cos ax \\cos bx \\cos cx = 0$ for some positive integers $a,$ $b,$ and $c.$ Find $a + b + c.$\n\nA. 9\nB. 14\nC. 16\nD. 12",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A positive number is called $n$-primable if it is divisible by $n$ and each of its digits is a one-digit prime number. How many 4-primable positive integers are there that are less than 1000?\n\nA. 4\nB. 2\nC. 6\nD. 7",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The average of 5 quantities is 10. The average of 3 of them is 4. What is the average of the remaining 2 numbers?\n\nA. 24\nB. 19\nC. 15\nD. 17",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Find the expenditure on digging a well 14 m deep and of 3 m diameter at a certain rate per cubic meter, if the total cost is Rs. 1781.28. What is the rate per cubic meter?\n\nA. 17.94\nB. 17.98\nC. 18.04\nD. 17.99",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Before leaving for a trip, Mrs. Hilt checked her car's odometer which showed she had traveled 212.3 miles. She stopped for lunch after driving some distance, at which point the odometer read 372 miles. Afterwards, she continued to her final destination, and the odometer then read 467.2 miles. During the journey, her car consumed a total of 12.5 gallons of fuel. Calculate the average speed of her car for the entire trip, given that she completed the journey in 6.25 hours.\n\nA. 40.77\nB. 40.78\nC. 40.74\nD. 40.79",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "what is the square root of 144 , divided by 6 ?\n\nA. 5\nB. 2\nC. 3\nD. 7",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "The set $T = \\{1, 2, 3, \\ldots, 99, 100\\}$ contains the first 100 positive integers. After removing the multiples of 2, 3, and 5 from the set $T$, how many integers remain?\n\nA. 24\nB. 23\nC. 25\nD. 26",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Emily and Olivia are both avid book readers. Their respective collections share fifteen of the same books. Emily has twenty-three books in her collection. Eight books are in Olivia's collection, but not Emily's. How many books are in either Emily's or Olivia's collection, but not both?\n\nA. 14\nB. 11\nC. 19\nD. 16",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Let \\( x \\) and \\( y \\) be real numbers such that\n\\[ 3x^2 + 6xy + 4y^2 = 1. \\]\nLet \\( m \\) and \\( M \\) be the minimum and maximum values of \\( x^2 + 2xy + y^2 \\), respectively. Find the product \\( mM \\).\n\nA. $\\frac{8}{9}$\nB. $\\frac{3}{9}$\nC. $\\frac{12}{9}$\nD. $\\frac{13}{9}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Susy goes to a large school with 800 students, while Sarah goes to a smaller school with only 300 students. At the start of the school year, Susy had 100 social media followers. She gained 40 new followers in the first week of the school year, half that in the second week, and half of that in the third week. Sarah only had 50 social media followers at the start of the year, but she gained 90 new followers the first week, a third of that in the second week, and a third of that in the third week. After three weeks, how many social media followers did the girl with the most total followers have?\n\nA. 180\nB. 182\nC. 179\nD. 183",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Compute the determinant of the following matrix:\n\\[\n\\begin{vmatrix} 7 & -2 \\\\\n                -3 & 5 \n\\end{vmatrix}.\n\\]\n\nA. 32\nB. 29\nC. 26\nD. 33",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "The sum of the digits of the result of the calculation \\(100 \\times 1 + 50 \\times 2 + 25 \\times 4 + 2010\\) is \\(\\quad\\)\n\nA. 302\nB. 301\nC. 303\nD. 308",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "If $x \\lt y \\lt 0$, then the simplified result of $\\frac{|x|}{x}+\\frac{|xy|}{xy}$ is ______.\n\nA. 5\nB. 1\nC. 2\nD. 0",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Jill has a difficult test to study for.  She decides to study one day for 2 hours.  The next day she doubles this amount, and the day after that she studies one hour less than the previous day.  How many minutes does Jill study over the 3 days?\n\nA. 540\nB. 535\nC. 542\nD. 536",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "What is the molecular weight of 8 moles of a certain compound if the molecular weight is 352?\n\nA. 2816\nB. 2812\nC. 2818\nD. 2817",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Given that $\\alpha + \\beta = \\frac{3\\pi}{4}.$ Find the value of $(1-\\tan \\alpha)(1-\\tan \\beta)=$ ___.\n\nA. 3\nB. 1\nC. 7\nD. 2",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "A rectangular swimming pool is 20 feet long and has a certain width. A deck that has uniform width surrounds the pool. The total area of the pool and deck is 728 square feet, and the width of the deck is 3 feet. What is the width of the swimming pool?\n\nA. 12.43\nB. 12.47\nC. 12.46\nD. 12.39",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "a person lent a certain sum of money at 4 % per annum at simple interest and in 8 years the interest amounted to rs . 306 less than the sum lent . what was the sum lent ?\n\nA. 455\nB. 453\nC. 450\nD. 451",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "In triangle $ABC$, point $F$ divides side $AC$ in the ratio $2:3$. Let $H$ be the midpoint of $CF$. Point $E$ is defined as the intersection of side $BC$ and line $BH$. Determine the ratio in which point $E$ divides side $BC$.\n**A)** $\\frac{4}{7}$\n**B)** $\\frac{7}{4}$\n**C)** $\\frac{3}{5}$\n**D)** $\\frac{5}{3}$\n**E)** $\\frac{6}{7}$\n\nA. $\\frac{8}{7}$\nB. $\\frac{9}{7}$\nC. $\\frac{4}{7}$\nD. $\\frac{2}{7}$",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "A football team lost 5 yards on their first play, then gained 13 yards on the second play. On the third play, they lost yardage equal to the square of the first play's loss and finally, on the fourth play, they gained half of the yardage lost in the third play. If the team's total progress must be greater than or equal to 30 yards to score a goal, did they score a goal?\n\nA. -4.5\nB. -4.4\nC. -4.0\nD. -4.9",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "What is the sum of 1.48, 2.32, and 8.45?\n\nA. 12.23\nB. 12.26\nC. 12.25\nD. 12.20",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "A quadrilateral has vertices at $(1,0)$, $(5,4)$, $(6,3)$, and $(6,0)$. Its perimeter can be expressed in the form $c\\sqrt2+d\\sqrt{17}$. Find the sum of $c$ and $d$.\n\nA. 1\nB. 2\nC. 4\nD. 5",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "What is the largest \\( 2 \\)-digit prime factor of the integer \\( n = {300 \\choose 150} \\)?\n\nA. 93\nB. 102\nC. 97\nD. 99",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "the average age of 8 men increases by 2 years when two women are included in place of two men of ages 20 and 28 years . find the average age of the women ?\n\nA. 37\nB. 32\nC. 34\nD. 28",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "If $\\sqrt{3\\sqrt{t-3}} = \\sqrt[4]{10 - t}$, then find $t$.\n\nA. 4.2\nB. 3.2\nC. 4.0\nD. 3.7",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "x and y are two towns. Ganesh covers the distance from x to y at an average speed of 60 km/hr. However, he covers the distance from y to x at an average speed of some km/hr. His average speed during the whole journey is 45 km/hr. What is his average speed from y to x?\n\nA. 36\nB. 41\nC. 35\nD. 33",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Raj has to remove snow from his driveway which is 30 feet long and 4 feet wide. There are two distinct layers of snow piled on each other: the first layer is 0.5 feet deep and the second layer is 0.3 feet deep. How many cubic feet of snow does Raj have to remove?\n\nA. 96\nB. 92\nC. 97\nD. 94",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Find \\(\\tan \\left( \\frac{5\\pi}{4} \\right)\\).\n\nA. 3\nB. 4\nC. 0\nD. 1",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "What is the units digit of the product of all the odd positive integers between 10 and 50 that are not multiples of 5?\n\nA. 3\nB. 6\nC. 8\nD. 1",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "There are 6 marbles in each box. How many marbles are in a certain number of boxes if there are 18 marbles in total?\n\nA. 0\nB. 8\nC. 3\nD. 4",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "if a person cover 3 / 5 part of his journey by train , 7 / 20 part of his journey by bus and rest 6.5 km . by walk . what is total distance of his journey ?\n\nA. 126\nB. 131\nC. 130\nD. 134",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "What is the largest multiple of $6$ whose negation is greater than $-150$?\n\nA. 146\nB. 144\nC. 140\nD. 142",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "You sold 220 chocolate cookies at $1 per cookie and some vanilla cookies at $2 per cookie. You made $360. How many vanilla cookies did you sell?\n\nA. 72\nB. 68\nC. 70\nD. 73",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "a 49 cm long wire is to be cut into two pieces so that one piece will be 2 / 5 th of the other , how many centimeters will the shorter piece be ?\n\nA. 12\nB. 14\nC. 9\nD. 15",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "In a box, there are 15 red, 9 blue, and 6 green balls. Six balls are drawn at random. What is the probability that 1 green, 2 blue, and 3 red balls are drawn?\n\nA. 0.1659\nB. 0.1650\nC. 0.1652\nD. 0.1655",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Given quadratic trinomials \\( f_{1}(x), f_{2}(x), \\ldots, f_{100}(x) \\) with identical coefficients for \\( x^{2} \\) and \\( x \\), but different constant terms, each having two roots. For each trinomial \\( f_{i}(x) \\), one root is chosen and denoted as \\( x_{i} \\). What values can the sum \\( f_{2}(x_{1}) + f_{3}(x_{2}) + \\ldots + f_{100}(x_{99}) + f_{1}(x_{100}) \\) take?\n\nA. 0\nB. 2\nC. 3\nD. 4",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Simplify $\\frac{36}{54}$.\n\nA. $\\frac{2}{3}$\nB. $\\frac{7}{3}$\nC. $\\frac{3}{3}$\nD. $\\frac{0}{3}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The smallest integer in the set $A = \\{ x \\in \\mathbb{R} \\mid |x - 2| \\leq 5 \\}$ is $\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_$.\n\nA. 2\nB. -5\nC. 0\nD. -3",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "If ( 1 / 2 ) ^ 22 times ( 1 / 81 ) ^ a certain variable equals 1 / 18 ^ 22, and the variable equals 11, what is the variable?\n\nA. 15\nB. 11\nC. 8\nD. 12",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "In the diagram, an equilateral triangle has a side length of $10$ cm. What is the perimeter of the triangle?\n\nA. 28\nB. 32\nC. 30\nD. 34",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "A sum of money is sufficient to pay p's wages for 24 days, q's wages for 40 days, and r's wages for 30 days. Help me find how long the same money can pay the wages of p, q, and r if they all work together.\n\nA. 15\nB. 10\nC. 12\nD. 14",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Evaluate $(-3)^{3}+(-3)^{2}+(-3)^{1}+3^{1}+3^{2}+3^{3}$.\n\nA. 20\nB. 17\nC. 16\nD. 18",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Juan rolls a fair regular octahedral die marked with the numbers 1 through 8. Then Amal rolls a fair six-sided die. What is the probability that the product of the two rolls is a multiple of 3?\n\nA. $\\frac{4}{2}$\nB. $\\frac{1}{2}$\nC. $\\frac{3}{2}$\nD. $\\frac{6}{2}$",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "What is the largest digit $N$ for which $2345N$ is divisible by 6?\n\nA. 0\nB. 4\nC. 9\nD. 6",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Let  $T$  denote the  $15$ -element set  $\\{10a+b:a,b\\in\\mathbb{Z},1\\le a<b\\le 6\\}$ . Let  $S$  be a subset of  $T$  in which all six digits  $1,2,\\ldots ,6$  appear and in which no three elements together use all these six digits. Determine the largest possible size of  $S$ .\n\nA. 9\nB. 7\nC. 8\nD. 11",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "The weight of 2 bags of chips is 800 g. The total weight of some bags of chips and 4 bottles of juice is 2 kg 200 g. A bag of chips is 350 g heavier than a bottle of juice. How many bags of chips are there in the total weight?\n\nA. 1\nB. 5\nC. 8\nD. 2",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "A certain amount of solution of alcohol and water is 5 percent alcohol. If 6.5 liters of alcohol and 3.5 liters of water are added to this solution, the solution produced is 17 percent alcohol. What is the initial volume of the solution?\n\nA. 44\nB. 43\nC. 40\nD. 42",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Their next opponent was the Green Team. Their final score is 68 points, and they led by a certain number of points. Green Team's final score is 39 points. By how many points did they lead?\n\nA. 33\nB. 29\nC. 30\nD. 24",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "the l . c . m . of two numbers is 42 . the numbers are in the ratio 2 : 3 . then sum of the number is :\n\nA. 65\nB. 72\nC. 66\nD. 70",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Dan has 32.0 green and 38.0 violet marbles. Mike took some of Dan's green marbles, and now Dan has 9 green marbles. How many green marbles did Mike take?\n\nA. 23.0\nB. 22.7\nC. 23.2\nD. 22.8",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "at a restaurant , glasses are stored in two different - sized boxes . one box contains 12 glasses , and the other contains 16 glasses . if the average number of glasses per box is 15 , and there are 16 more of the larger boxes , what is the total number of glasses e at the restaurant ? ( assume that all boxes are filled to capacity . )\n\nA. 481\nB. 485\nC. 480\nD. 478",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Vika has 60 cards with numbers from 1 to 60. She wants to pair all the cards such that each pair has the same modulus of the difference between the numbers. How many ways are there to do this?\n\nA. 8\nB. 12\nC. 7\nD. 13",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "In a box, there are 3 pairs of gloves with different colors (one pair each of red, blue, and yellow). Two gloves are taken out randomly with replacement. Let event $A$ represent \"the two gloves taken out are one left-hand and one right-hand glove, but they do not match\", then the probability of event $A$ is ( ).\n\nA: $ \\dfrac {1}{6}$\nB: $ \\dfrac {1}{3}$\nC: $ \\dfrac {1}{5}$\nD: $ \\dfrac {2}{5}$\n\nA. $\\frac{5}{3}$\nB. $\\frac{6}{3}$\nC. $\\frac{3}{3}$\nD. $\\frac{1}{3}$",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "If \\(\\sum_{n = 0}^{\\infty} \\cos^{2n} \\theta = 9\\), what is the value of \\(\\cos 2\\theta\\)?\n\nA. $\\frac{7}{9}$\nB. $\\frac{3}{9}$\nC. $\\frac{9}{9}$\nD. $\\frac{6}{9}$",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Using the digits 1, 2, 3, 4 only once to form a 4-digit number, how many of them are divisible by 11?\n\nA. 9\nB. 8\nC. 10\nD. 7",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Two cars leave City A at the same time to travel to city B. One car travels at 72 km/h and the other at 78 km/h. The slower car arrives 0.333333 hours after the faster car. How far apart are City A and City B?\n\nA. 316\nB. 307\nC. 308\nD. 312",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Given that \\( A \\) and \\( B \\) are two distinct points on the parabola \\( y = 3 - x^2 \\) that are symmetric with respect to the line \\( x + y = 0 \\). What is the distance \\( |AB| \\)?\n\nA. 3\nB. 4\nC. \\( 3 \\sqrt{2} \\)\nD. \\( 4 \\sqrt{2} \\)",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "What is the sum of all the solutions of $x = \\left|3x - |100 - 3x|\\right|$?\n\nA. 134.29\nB. 134.31\nC. 134.28\nD. 134.25",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Since Jason started investing, he has earned the same amount he invested twice over in a certain number of months. Jason's investment currently is worth $90. He has been earning $12 per month from his investment assuming he has been earning an equal amount of returns each month. How many months has he been investing?\n\nA. 4\nB. 9\nC. 5\nD. 2",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "In a group of ducks and cows, the total number of legs are 36 more than twice the number of heads. Find the total number of buffaloes.\n\nA. 18\nB. 13\nC. 16\nD. 23",
+    "output": "",
+    "answer": "A"
+},
+{
+    "problem": "Given that the variance of the data $a_1$, $a_2$, ..., $a_n$ is 4, the variance of the data $2a_1$, $2a_2$, ..., $2a_n$ is ______.\n\nA. 11\nB. 16\nC. 13\nD. 14",
+    "output": "",
+    "answer": "B"
+},
+{
+    "problem": "Convert between number systems; convert the base-5 number $412_{(5)}$ to base-7.\n\nA. 208\nB. 217\nC. 212\nD. 216",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "Jack has a collection of 6 classic authors. Each author has a certain number of books, and Jack has 198 books in the classics section. How many books does each author have?\n\nA. 30\nB. 38\nC. 33\nD. 37",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "As shown in the figure, first place 5 pieces (4 black and 1 white) on a circle. Then, place a white piece between two pieces of the same color, and place a black piece between two pieces of different colors, while removing the original 5 pieces. Continuously perform these operations. What is the maximum number of white pieces that can be on the circle among the 5 pieces?\n\nA. 5\nB. 2\nC. 3\nD. 1",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "A rectangle is inscribed within a semi-circle with a perimeter of 126 cm. One pair of opposite sides of the rectangle are tangent to the semi-circle. The length of the rectangle is three times its width. What is the radius of the semi-circle?\n\nA. 23.624\nB. 23.623\nC. 23.630\nD. 23.625",
+    "output": "",
+    "answer": "D"
+},
+{
+    "problem": "Find the smallest natural number \\( n \\) for which \\( 1999! \\) is not divisible by \\( 34^n \\).\n\nA. 121\nB. 128\nC. 124\nD. 125",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "The hyperbola given by the equation \\[\\frac{x^2}{121} - \\frac{y^2}{81} = 1\\] has asymptotes $y = \\pm nx,$ where $n$ is positive. Find $n.$\n\nA. $\\frac{6}{11}$\nB. $\\frac{10}{11}$\nC. $\\frac{9}{11}$\nD. $\\frac{5}{11}$",
+    "output": "",
+    "answer": "C"
+},
+{
+    "problem": "donovan and michael are racing around a circular 400 - meter track . if donovan runs each lap in 48 seconds and michael runs each lap in 40 seconds , how many laps will michael have to complete in order to pass donovan , assuming they start at the same time ?\n\nA. 8\nB. 9\nC. 10\nD. 6",
+    "output": "",
+    "answer": "D"
+}
+]
